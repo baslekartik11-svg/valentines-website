@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be My Valentine ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        color: white;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 40px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+        margin-bottom: 30px;
+        font-size: 28px;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 16px;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        margin: 10px;
+        transition: 0.3s ease;
+    }
+
+    .yes-btn {
+        background-color: #ff4d6d;
+        color: white;
+    }
+
+    .yes-btn:hover {
+        background-color: #ff1e4d;
+        transform: scale(1.1);
+    }
+
+    .no-btn {
+        background-color: #ffffff;
+        color: #ff4d6d;
+    }
+
+    .message {
+        margin-top: 20px;
+        font-size: 20px;
+        display: none;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Will You Be My Valentine? 💖</h1>
+
+    <button class="yes-btn" onclick="sayYes()">Yes ❤️</button>
+    <button class="no-btn" onclick="sayNo()">No 💔</button>
+
+    <div class="message" id="response"></div>
+</div>
+
+<script>
+function sayYes() {
+    const msg = document.getElementById("response");
+    msg.style.display = "block";
+    msg.innerHTML = "YAYYY!!! ❤️ You just made my day!";
+}
+
+function sayNo() {
+    const msg = document.getElementById("response");
+    msg.style.display = "block";
+    msg.innerHTML = "That's okay 😊 I still think you're amazing!";
+}
+</script>
+
+</body>
+</html>
+
